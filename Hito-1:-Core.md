@@ -1,10 +1,10 @@
 # Documentación del Diseño de Software.
 
-## Diseño
+> ## Diseño
 
-## Pruebas Unitarias
+> ## Pruebas Unitarias
 
-### TestRunner
+>> ### TestRunner
 
 ```
 public class TestRunner
@@ -21,14 +21,73 @@ public class TestRunner
 }
 ```
 
-### CoffeShopTestSuite
+***
 
-### ProductImplTest
+>> ### CoffeShopTestSuite
 
-### MenuTest
+```
+@RunWith(Suite.class)
+@Suite.SuiteClasses(
+		{
+			ProductImplTest.class,
+			ProductTest.class,
+			OrderImplTest.class,
+			MenuTest.class,
+			OrderFactoryTest.class,
+			OrderServiceTest.class
+		})
 
-### OrderImplTest
+public class CoffeeShopTestSuite
+{
+	//Empty
+}
+```
 
-### OrderFactoryTest
+***
 
-### OrderServiceTest
+>> ### ProductImplTest
+
+`private ProductImpl myProduct = (ProductImpl) ProductCatalog.Instance().getProduct(0);`
+
+>>> #### IdCheckProductImpl
+
+```
+public void IdCheckProductImpl()
+{
+    Assert.assertEquals("DifferentIdAtProductImpl1", 0, myProduct.getId());
+}
+```
+
+>>> #### PriceCheckProductImpl
+
+```
+public void PriceCheckProductImpl()
+{
+    Assert.assertEquals(0,  myProduct.getPrice().compareTo(new BigDecimal(1.2)));
+}
+```
+
+>>> #### NameCheckProductImpl
+
+```
+public void NameCheckProductImpl()
+{
+    Assert.assertEquals("DifferentNameAtProductImpl1", "Patatas fritas", myProduct.getName());
+}
+```
+
+***
+
+>> ### MenuTest
+
+***
+
+>> ### OrderImplTest
+
+***
+
+>> ### OrderFactoryTest
+
+***
+
+>> ### OrderServiceTest
