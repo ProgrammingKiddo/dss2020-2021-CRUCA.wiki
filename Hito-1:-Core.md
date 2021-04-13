@@ -4,7 +4,7 @@
 
 > ## Pruebas Unitarias
 
->> ### TestRunner
+* ### TestRunner
 
 ```
 public class TestRunner
@@ -20,10 +20,7 @@ public class TestRunner
 	}
 }
 ```
-
-***
-
->> ### CoffeShopTestSuite
+* ### CoffeShopTestSuite
 
 ```
 @RunWith(Suite.class)
@@ -42,14 +39,11 @@ public class CoffeeShopTestSuite
 	//Empty
 }
 ```
-
-***
-
->> ### ProductImplTest
+* ### ProductImplTest
 
 `private ProductImpl myProduct = (ProductImpl) ProductCatalog.Instance().getProduct(0);`
 
->>> #### IdCheckProductImpl
+> * #### IdCheckProductImpl
 
 ```
 public void IdCheckProductImpl()
@@ -58,7 +52,7 @@ public void IdCheckProductImpl()
 }
 ```
 
->>> #### PriceCheckProductImpl
+> * #### PriceCheckProductImpl
 
 ```
 public void PriceCheckProductImpl()
@@ -67,7 +61,7 @@ public void PriceCheckProductImpl()
 }
 ```
 
->>> #### NameCheckProductImpl
+> * #### NameCheckProductImpl
 
 ```
 public void NameCheckProductImpl()
@@ -75,19 +69,10 @@ public void NameCheckProductImpl()
     Assert.assertEquals("DifferentNameAtProductImpl1", "Patatas fritas", myProduct.getName());
 }
 ```
+* ### MenuTest
 
-***
+* ### OrderImplTest
 
->> ### MenuTest
+* ### OrderFactoryTest
 
-***
-
->> ### OrderImplTest
-
-***
-
->> ### OrderFactoryTest
-
-***
-
->> ### OrderServiceTest
+* ### OrderServiceTest
