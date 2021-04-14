@@ -2,77 +2,28 @@
 
 > ## Diseño
 
-> ## Pruebas Unitarias
+* ### Diagrama de Clases
 
-* ### TestRunner
+* ### Product
 
-```
-public class TestRunner
-{
-	public static void main(String[] args)
-	{
-		Result result = JUnitCore.runClasses(CoffeeShopTestSuite.class);
-		for(Failure failure : result.getFailures())
-		{
-			System.out.println(failure.toString());
-		}
-		System.out.println(result.wasSuccessful());
-	}
-}
-```
-* ### CoffeShopTestSuite
+  * #### Interfaz Producto:
 
-```
-@RunWith(Suite.class)
-@Suite.SuiteClasses(
-		{
-			ProductImplTest.class,
-			ProductTest.class,
-			OrderImplTest.class,
-			MenuTest.class,
-			OrderFactoryTest.class,
-			OrderServiceTest.class
-		})
+    Esta clase interfaz ha sido creada con la intención de dar acceso a ciertas funciones de los objetos productos. De esta forma, aquellas que no son necesarias para el usuario y sólo se utilicen dentro de su implementación no sean accesibles para este.   
 
-public class CoffeeShopTestSuite
-{
-	//Empty
-}
-```
-* ### ProductImplTest
+  * #### Clase de Implementación de Producto:
 
-`private ProductImpl myProduct = (ProductImpl) ProductCatalog.Instance().getProduct(0);`
+    El objetivo de esta clase es gestionar los objetos productos: Construir un producto, modificarlos y devolver los datos de interés a través de sus observadores. En ella se encuentran implementadas todas las funciones que están disponibles de cara al exterior mediante la clase interfaz nombrada anteriormente.
 
-> * #### IdCheckProductImpl
+  * #### Clase Menú:
 
-```
-public void IdCheckProductImpl()
-{
-    Assert.assertEquals("DifferentIdAtProductImpl1", 0, myProduct.getId());
-}
-```
+    Un menú está formado de distintos objetos producto y a su vez es un producto más. Para la correcta implementación de esta clase hemos usado el patrón composite. 
 
-> * #### PriceCheckProductImpl
+* ### A
 
-```
-public void PriceCheckProductImpl()
-{
-    Assert.assertEquals(0,  myProduct.getPrice().compareTo(new BigDecimal(1.2)));
-}
-```
+* ### A
 
-> * #### NameCheckProductImpl
+* ### A
 
-```
-public void NameCheckProductImpl()
-{
-    Assert.assertEquals("DifferentNameAtProductImpl1", "Patatas fritas", myProduct.getName());
-}
-```
-* ### MenuTest
+* ### A
 
-* ### OrderImplTest
-
-* ### OrderFactoryTest
-
-* ### OrderServiceTest
+* ### A
