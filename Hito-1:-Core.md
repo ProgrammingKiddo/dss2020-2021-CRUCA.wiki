@@ -18,12 +18,20 @@
 
     Un menú está formado de distintos objetos producto y a su vez es un producto más. Para la correcta implementación de esta clase hemos usado el patrón composite. 
 
-* ### A
+* ### Pedido
 
-* ### A
+  * #### Interfaz de Pedido:
 
-* ### A
+    La clase Interfaz de Pedido contendrá los métodos disponibles de los objetos pedido para los usuarios, es decir, aquellas que sólo consideremos necesarias. 
 
-* ### A
+  * #### Clase de Implementación de Pedido:
 
-* ### A
+    Contiene la implementación de las distintas funciones que son aplicables a un objeto pedido, tanto las que son visibles a través de su interfaz como las que están ocultas para los usuarios.
+
+  * #### Factoría de Pedidos:
+
+    Esta clase se encarga de proporcionar funciones para la creación de objetos pedido para un objeto cafetería y una fecha concretos. Existe un entero estático dentro de la clase cuya función es asignar un código único a cada pedido de forma consecutiva.
+
+  * #### Servicio de Pedido:
+
+    Las funcionalidades de esta clase son algunas externas que hacen falta para el uso correcto de la aplicación. Tiene una dependencia hacia la clase de Implementación de Pedido ya que hace uso de sus funciones para modificar correctamente los distintos objetos pedido.
