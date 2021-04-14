@@ -7,6 +7,7 @@
 La pantalla principal muestra la cafetería en la que se encuentra el usuario y donde va a realizar los cambios. La cafetería la obtendremos como un atributo. Las opciones que ofrece esta vista son:
 
 
+
 * ### Pantalla de Pedido en Proceso:
 
 
