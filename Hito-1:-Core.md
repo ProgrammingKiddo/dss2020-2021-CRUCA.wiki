@@ -4,6 +4,8 @@
 
 * ### Diagrama de Clases
 
+![Pqnosale](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.istockphoto.com%2Fes%2Ffoto%2Fwawa-gm957447786-261439168&psig=AOvVaw0XrCDLDsMt0ZEOXjCHI2fT&ust=1618523893478000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCODfiMDd_u8CFQAAAAAdAAAAABAD)
+
 * ### Product
 
   * #### Interfaz Producto:
