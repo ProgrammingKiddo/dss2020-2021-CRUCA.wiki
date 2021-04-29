@@ -4,7 +4,7 @@
 
 * ### Diagrama de Clases
 
-![](https://file.io/rKmxv3f49sFM)
+![](https://github.com/ProgrammingKiddo/dss2020-2021-CRUCA/blob/291dcebd026278dd7cbd1509913a827f262c32be/DiagramaClases.png)
 
 * ### Product
 
