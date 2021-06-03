@@ -39,8 +39,16 @@ Para facilitar la comunicación entre la cocina y el sistema, en este hito hemos
 
 > ## Actualización del Core API:
 
-* ### Creación de la Clase Usuario:
+Para este hito ha sido necesario modificar y añadir algunas clases de la aplicación que desarrollamos en los hitos anteriores. A continuación veremos los cambios realizados:
 
-* ### Modificación de la clase PedidoImpl:
+* ### Creación de la Clase Usuario: 
 
-* ### Creación de la clase UserCon
+Debido a que se ha ampliado el rango de usuarios que puedan usar la aplicación que se ha desarrollado, nos hemos visto en la necesidad de almacenar los datos de estos. Por tanto, hemos creado una clase de Usuario que contendrá atributos como el DNI, el nombre, el apellido, el correo electrónico, la fecha de nacimiento y el número de la tarjeta universitaria. Además, almacenamos para cada uno de ellos los distintos pedidos que ha ido realizando a lo largo del uso de la aplicación.
+
+* ### Modificación de la Clase de Implementación de Pedido:
+
+La modificación que ha recibido esta clase es la inclusión de un nuevo atributo que corresponde a la hora en la que el usuario ha programado el pedido y un método que de la posibilidad de asignar al atributo una fecha concreta ya que, por defecto, esta se pone a la fecha actual.
+
+* ### Modificación de la Clase Cafetería:
+
+Como se ha comentado anteriormente, los pedidos llegan al email de la cocina de la cafetería entonces ha sido necesario añadir un nuevo atributo a la misma que contenga la dirección de correo electrónico de la misma.
