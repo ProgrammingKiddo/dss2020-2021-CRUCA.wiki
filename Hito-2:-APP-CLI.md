@@ -47,3 +47,7 @@ Esta función recibirá por parámetro una cafetería y una fecha y mostrará po
 ***
 
 > ## Persistencia de Ficheros:
+
+Para este hito, pasamos de almacenar la información correspondiente a los distintos objetos con los que trabajamos de memoria a distintos ficheros individuales para estos. Guardaremos y cargaremos, en principio, las distintas cafeterías, los pedidos y los productos, con sus atributos correspondientes.
+
+La decisión de hacer realizar el sistema de persistencia mediante ficheros de esta forma viene precedida por la necesidad de acceder a ellos en momentos concretos de la ejecución del sistema. De forma que, si en algún momento necesitamos acceder a alguno de los objetos, podamos hacerlo sin tener que sobrecargar la memoria del sistema y además nos da la oportunidad de que, una vez modificado un objeto concreto, podamos guardar inmediatamente el cambio y de esta forma, otra persona que acceda al sistema tendrá todos los datos actualizados cuando los necesite.
