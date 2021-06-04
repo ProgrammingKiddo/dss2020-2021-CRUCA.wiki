@@ -29,6 +29,16 @@ Las funciones son las siguientes:
 
 **Mostrar Productos:** Muestra todos los productos disponibles de una cafetería concreta.
 
+* ### Clase ProductController:
+
+Esta clase ha sido creada para que desde la _api http_ un usuario pueda gestionar su perfil registrado en nuestro sistema desarrollado ofreciéndole distintas funcionalidades para ello. Estas son las siguientes:
+
+**Obtener Usuario:** Obtenemos los distintos datos de un usuario concreto a partir de un DNI que nos facilite el mismo.
+
+**Editar Perfil:** Nos permite editar los datos guardados en nuestro sistema de un usuario.
+
+**Obtener Pedidos de Usuario:** Para un usuario concreto, devolverá todos los pedidos que ha realizado este.
+
 ***
 
 > ## Notificación por Email:
@@ -52,3 +62,8 @@ La modificación que ha recibido esta clase es la inclusión de un nuevo atribut
 * ### Modificación de la Clase Cafetería:
 
 Como se ha comentado anteriormente, los pedidos llegan al email de la cocina de la cafetería entonces ha sido necesario añadir un nuevo atributo a la misma que contenga la dirección de correo electrónico de la misma.
+
+***
+
+> ## Actualización de la Persistencia en Ficheros:
+
