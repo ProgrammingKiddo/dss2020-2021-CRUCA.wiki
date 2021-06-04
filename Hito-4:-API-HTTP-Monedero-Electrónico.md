@@ -27,3 +27,5 @@ Le llegará al usuario a través de un correo electrónico usando el sistema des
 ***
 
 > ## Persistencia en Base de Datos
+
+En este punto del hito, utilizamos Spring
