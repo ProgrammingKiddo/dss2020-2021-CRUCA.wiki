@@ -1,6 +1,6 @@
 # API HTTP para un backend monedero electrónico
 
-> ## Actualización del Coreapi
+> ## Actualización del Core API
 
 En este hito es necesario crear una clase en nuestro sistema que soporte los objetos que tenga que representen las tarjetas con sus atributos necesarios como son el DNI del usuario, el número que la identifique y la cantidad de dinero que tiene el usuario dentro de esta para poder realizar pagos en los distintos establecimientos en los que se permita su uso.
 
@@ -28,4 +28,10 @@ Le llegará al usuario a través de un correo electrónico usando el sistema des
 
 > ## Persistencia en Base de Datos
 
-En este punto del hito, utilizamos Spring
+En este punto del hito, utilizamos Spring Data JPA para generar la base de datos a partir de las siguientes clases:
+
+**Pago:** Esta clase da cuerpo a los distintos pagos que haga el usuario y que después serán guardados en la base de datos. Están formados por el identificador del pago, que actuará como clave primaria dentro de la base de datos, el usuario que ha realizado el pago, el concepto del mismo, la fecha en la que se ha realizado y por último la cantidad que se le ha descontado de su tarjeta universitaria.
+
+**Recarga:** Representa las distintas recargas que ha realizado el usuario a su tarjeta universitaria. Tendremos almacenados el identificador de la recarga, que al igual que en la clase anterior, se utilizará como clave primaria. Encontraremos también el DNI de la persona que ha realizado la recarga, el número de la tarjeta a la que se le ha aplicado, la cantidad añadida y la cantidad final tras la recarga.
+
+**Repositorio de Pagos y Recarga:** Los repositorios se usarán para dar forma a las tablas que almacenarán los pagos y las recargas en la base de datos. Estas, son interfaces que están heredadas de la clase _CrudRepository_ y en la que indicamos cuál será la clave primaria y el tipo de cada una de las instancias que irá asociado a cada una de las claves.
