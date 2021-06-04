@@ -1,11 +1,12 @@
-# API HTTP para Monedero Electrónico
+# API HTTP para un backend monedero electrónico
 
-> ## P1
+> ## Actualización del Coreapi
+
+En este hito
+***
+
+> ## Interfaz HTTP para Funcionalidades de Tarjeta
 
 ***
 
-> ## P1
-
-***
-
-> ## P1
+> ## Persistencia en Base de Datos
