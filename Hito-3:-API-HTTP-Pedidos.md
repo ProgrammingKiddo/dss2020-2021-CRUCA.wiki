@@ -1,5 +1,11 @@
 # API HTTP para un backend de pedidos.
 
+> ## Diagrama de Clases de la API HTTP:
+
+
+
+***
+
 > ## API HTTP Pedidos:
 
 Para dar la posibilidad de que los usuarios de la universidad puedan realizar pedidos desde máquinas distintas a la aplicación que se encuentre en otra distinta se ha desarrollado una API HTTP que facilite a los usuarios la posibilidad de hacerlo.
