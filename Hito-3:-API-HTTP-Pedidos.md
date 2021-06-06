@@ -2,7 +2,7 @@
 
 > ## Diagrama de Clases de la API HTTP:
 
-
+![](https://github.com/ProgrammingKiddo/dss2020-2021-CRUCA/blob/3378f742a343822ef11fcfeec7f0b64fc7007986/apihttp.png)
 
 ***
 
