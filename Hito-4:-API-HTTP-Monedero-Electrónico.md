@@ -2,6 +2,12 @@
 
 > ## Actualización del Core API
 
+
+
+***
+
+> ## Actualización del Core API
+
 En este hito es necesario crear una clase en nuestro sistema que soporte los objetos que tenga que representen las tarjetas con sus atributos necesarios como son el DNI del usuario, el número que la identifique y la cantidad de dinero que tiene el usuario dentro de esta para poder realizar pagos en los distintos establecimientos en los que se permita su uso.
 
 Debemos destacar también la existencia dentro de esta clase también de dos funciones que permiten añadir dinero o eliminar en función de si se realiza una recarga de la misma o si se usa para comprar respectivamente.
