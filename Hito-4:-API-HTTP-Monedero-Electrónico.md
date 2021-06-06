@@ -1,8 +1,8 @@
-# API HTTP para un backend monedero electrónico
+# API HTTP para un backend Monedero Electrónico
 
-> ## Actualización del Core API
+> ## Diagrama de Clases de la API HTTP del Monedero Electrónico
 
-
+![](https://github.com/ProgrammingKiddo/dss2020-2021-CRUCA/blob/3378f742a343822ef11fcfeec7f0b64fc7007986/database.png)
 
 ***
 
