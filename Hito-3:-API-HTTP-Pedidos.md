@@ -67,3 +67,4 @@ Como se ha comentado anteriormente, los pedidos llegan al email de la cocina de 
 
 > ## Actualización de la Persistencia en Ficheros:
 
+Debido a que en este hito hemos necesitado crear un nuevo tipo Usuario, hemos actualizado la persistencia en ficheros añadiendo a esta la posibilidad de guardar los usuarios y cargarlos de la misma forma que se explicó en el hito anterior.
