@@ -2,7 +2,7 @@
 
 > ## Diagrama de Clases Hito 2:
 
-
+![](https://github.com/ProgrammingKiddo/dss2020-2021-CRUCA/blob/283fe5f2774ebb58abcd3546ef6c3cc65d3678c8/hito2.png)
 
 ***
 
