@@ -12,19 +12,25 @@ Para dar la posibilidad de que los usuarios de la universidad puedan realizar pe
 
 * ### Clase ApiHttpAplication:
 
-Esta clase está vacía ya que su principal función es conectar la aplicación desarrollada con el _backend http_ creado para la misma y para ello se usan distintas etiquetas de _SpringWeb_ que son **@Configuration** y **@ComponentScan** y cuyas funciones son indicar la configuración de la misma e  indicar a que paquete concreto se unirá respectivamente.
+Esta clase contiene las distintas estructuras que siguen los diferentes objetos que usamos ya que su principal función es conectar la aplicación desarrollada con el _backend http_ creado para la misma y para ello se usan distintas etiquetas de _SpringWeb_ que son **@Bean**, para indicar que objetos va a necesitar cargar, **@Configuration** y **@ComponentScan** y cuyas funciones son indicar la configuración de la misma e  indicar a que paquete concreto se unirá respectivamente.
 
 * ### Clase OrderController:
 
 Como la principal funcionalidad de nuestra _api http_ es proporcionar los servicios al cliente de realizar pedidos, en esta clase facilitamos las distintas funciones necesarias para ello. Estas son las siguientes:
 
+**Crear Pedido:** Crea un pedido nuevo en la cafetería correspondiente, que además se añade a los distintos pedidos del usuario. Ese pedido tendrá como estado inicial abierto.
+
 **Añadir Producto al Pedido:** Teniendo un pedido concreto, añadimos a él un producto de la cafetería indicando la cantidad del mismo. Podrá capturar una excepción en caso de que no haya suficiente stock del producto en la cafetería.
 
 **Eliminar Producto del Pedido:** Teniendo un pedido concreto, eliminamos una cantidad concreta de un producto del mismo. Podrá capturar una excepción si no hay una cantidad suficiente en el pedido para eliminar o si el producto elegido no existe en el pedido.
 
-**Cambiar Estado del Pedido:** Teniendo un pedido concreto, el estado de este puede variar dependiendo de la fase en la que se encuentre. Estas  son: en cocina, entregado, pagado y finalizado. Los estados son secuenciales y por tanto no es posible cambiar de estado como se desee, de ser así, se capturará una excepción advirtiendo de ello.
+**Finalizar Pedido:** Cambia el estado del pedido a finalizado. 
 
 **Mostrar Caja del Día:** Nos permite consultar las ganancias y el número de pedidos de una fecha concreta.
+
+**Programar Hora del Pedido:** Se añade una hora a un pedido concreto que corresponda a la hora que desea el cliente que se realice su pedido.
+
+**Notificar a cocina:** A partir de la hora que comentamos en la función anterior, se le mandará un correo a cocina con la hora del pedido.
 
 * ### Clase ProductController:
 
@@ -35,7 +41,7 @@ Las funciones son las siguientes:
 
 **Mostrar Productos:** Muestra todos los productos disponibles de una cafetería concreta.
 
-* ### Clase ProductController:
+* ### Clase UserController:
 
 Esta clase ha sido creada para que desde la _api http_ un usuario pueda gestionar su perfil registrado en nuestro sistema desarrollado ofreciéndole distintas funcionalidades para ello. Estas son las siguientes:
 
